@@ -25,4 +25,7 @@
 
 > Captura real no celular pendente; ainda precisa ser feita no aparelho.
 
+Para abrir o app, execute `cd web`, `npm install` e `npx expo start --tunnel`.
+Depois, leia o QR code com o Expo Go no celular.
+
 ---

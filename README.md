@@ -19,10 +19,10 @@
 
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+![Captura do aplicativo React Native no navegador](screenshots/web.png)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+> Captura real no celular pendente; ainda precisa ser feita no aparelho.
 
 ---

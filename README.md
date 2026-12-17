@@ -12,7 +12,10 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+### Gabriel Carrilho da Silva
+
+- **GitHub**: [gabrielzzzs](https://github.com/gabrielzzzs)
+- **LinkedIn**: não possui perfil.
 
 ### Frontend mobile no navegador
 
